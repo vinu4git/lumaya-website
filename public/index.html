@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F1F0F5">
+<title>Whizmaya — agency-quality video content for startups</title>
+<meta name="description" content="An AI-native creative agency that turns your brief into a video content pipeline. Self-serve new variations, or let us manage it.">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=chillax@500,700&f[]=general-sans@400,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap">
+<style>
+/* Layout: one narrow phone-first column, generous vertical air, oversized display type with hairline section labels */
+:root{
+  --bg:#F1F0F5;      /* near-white, violet-biased */
+  --ink:#17161C;     /* near-black */
+  --muted:#5D5A6B;   /* saturated mid neutral */
+  --line:#CFCBDD;    /* light saturated neutral */
+  --panel:#E3E0EE;   /* surface neutral */
+  --accent:#3A2EE8;  /* ultramarine: buttons and links only */
+  --on-accent:#F6F5FF;
+  --display:"Chillax","Space Grotesk",system-ui,sans-serif;
+  --text:"General Sans","Inter",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#121110;--ink:#EFEEEA;--muted:#A3A09A;--line:#34322D;--panel:#1D1C19;
+    --accent:#D99B2E;--on-accent:#121110;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#121110;--ink:#EFEEEA;--muted:#A3A09A;--line:#34322D;--panel:#1D1C19;
+  --accent:#D99B2E;--on-accent:#121110;color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{
+  background:var(--bg);color:var(--ink);
+  font-family:var(--text);font-size:1.0625rem;line-height:1.6;
+  padding-inline:clamp(1.25rem,5vw,3rem);
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:46rem;margin-inline:auto;display:flex;flex-direction:column}
+a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+
+header.top{
+  display:flex;justify-content:space-between;align-items:baseline;
+  padding-block:1.5rem;border-bottom:1px solid var(--line);
+}
+.mark{font-family:var(--display);font-weight:700;font-size:1.05rem;letter-spacing:-.02em}
+.mark span{color:var(--muted);font-weight:400}
+
+section{padding-block:clamp(3.5rem,10vw,6.5rem);border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+.label{
+  font-family:var(--display);font-size:.75rem;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+  margin:0 0 1.75rem;
+}
+
+h1{
+  font-family:var(--display);font-weight:700;
+  font-size:clamp(2.6rem,9.5vw,5.25rem);line-height:.98;letter-spacing:-.045em;
+  margin:0 0 1.75rem;text-wrap:balance;
+  margin-left:-.04em; /* optical alignment of the cap stem */
+}
+.lede{font-size:clamp(1.125rem,2.6vw,1.3rem);color:var(--muted);max-width:34ch;margin:0 0 2.5rem}
+
+.btn{
+  display:inline-flex;align-items:center;gap:.6rem;
+  background:var(--accent);color:var(--on-accent);text-decoration:none;
+  font-family:var(--display);font-weight:500;font-size:1rem;
+  padding:.95rem 1.5rem;border-radius:999px;
+  border:1.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink);
+  transition:transform .15s ease,box-shadow .15s ease;
+}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn svg{width:1em;height:1em}
+
+h2{
+  font-family:var(--display);font-weight:700;
+  font-size:clamp(2rem,6.5vw,3.25rem);line-height:1;letter-spacing:-.04em;
+  margin:0 0 1.5rem;margin-left:-.03em;
+}
+p.body{max-width:62ch;margin:0}
+.work-card{
+  background:var(--panel);border-radius:1.25rem;
+  padding:clamp(1.5rem,5vw,2.5rem);display:flex;flex-direction:column;gap:1.75rem;
+}
+.textlink{font-family:var(--display);font-weight:500;display:inline-flex;gap:.45rem;align-items:center}
+.textlink svg{width:.9em;height:.9em}
+
+.contact-line{
+  font-family:var(--display);font-weight:500;
+  font-size:clamp(1.5rem,4.8vw,2.25rem);line-height:1.15;letter-spacing:-.03em;
+  margin:0 0 2rem;max-width:22ch;text-wrap:balance;
+}
+.email-row{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1rem}
+.email{font-family:var(--display);font-size:clamp(1.05rem,3.4vw,1.35rem);word-break:break-all}
+.copy{
+  font:inherit;font-family:var(--display);font-size:.85rem;color:var(--ink);
+  background:transparent;border:1.5px solid var(--line);border-radius:999px;
+  padding:.45rem .95rem;cursor:pointer;
+}
+.copy:hover{border-color:var(--ink)}
+
+footer{padding-block:2rem 3rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="mark">Whizmaya<span> / Vineeth</span></div>
+  </header>
+
+  <section id="top" aria-labelledby="h-hero">
+    <h1 id="h-hero">Agency-quality video content, without the production house.</h1>
+    <p class="lede">We turn your brief into a video content pipeline built for your brand. Make new variations yourself, or let us run it for you.</p>
+    <a class="btn" href="https://creative-fusion.lumayalabs.com/" target="_blank" rel="noopener">See how it works
+      <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13L13 3M13 3H5.5M13 3v7.5" stroke="currentColor" stroke-width="1.6"/></svg>
+    </a>
+  </section>
+
+  <section id="work" aria-labelledby="h-work">
+    <p class="label">My Work</p>
+    <div class="work-card">
+      <h2 id="h-work">Whizmaya</h2>
+      <p class="body">Startups and small brands need fresh video every month and for every launch, but production houses are expensive and AI tools take time to learn. Whizmaya is an AI-native creative agency. We learn your brand once, create variations you can test, and hand you a pipeline you can keep using, or keep managing it for you.</p>
+      <a class="textlink" href="https://creative-fusion.lumayalabs.com/" target="_blank" rel="noopener">See our internal pipeline tool
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13L13 3M13 3H5.5M13 3v7.5" stroke="currentColor" stroke-width="1.6"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="h-about">
+    <p class="label" id="h-about">About</p>
+    <p class="body">I'm a storyteller at heart, techie by profession. I spent a good stretch of time at a creative agency doing UI/UX, and when video generation tools took off, I dove in hands-on. Working with founders, I saw the same thing again and again: they knew what their brand should say, but couldn't get usable video from a production house or from AI tools on their own. So I started Whizmaya, an agency that does the creative translation for them, built on our own tooling.</p>
+  </section>
+
+  <section id="contact" aria-labelledby="h-contact">
+    <p class="label">Contact</p>
+    <p class="contact-line" id="h-contact">Want to be a pilot client, or just want to talk about your brand's content? Email me.</p>
+    <div class="email-row">
+      <a class="email" href="mailto:vineeth@lumayalabs.com">vineeth@lumayalabs.com</a>
+      <button class="copy" id="copy-email" type="button">Copy</button>
+    </div>
+  </section>
+
+  <footer>Whizmaya</footer>
+</div>
+
+<script>
+(function(){
+  var btn=document.getElementById('copy-email');
+  var email='vineeth@lumayalabs.com';
+  function done(t){btn.textContent=t;setTimeout(function(){btn.textContent='Copy'},1800)}
+  function fallback(){
+    var el=document.querySelector('.email');var r=document.createRange();r.selectNodeContents(el);
+    var s=window.getSelection();s.removeAllRanges();s.addRange(r);done('Selected');
+  }
+  btn.addEventListener('click',function(){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(email).then(function(){done('Copied')},fallback);
+    }else{fallback()}
+  });
+})();
+</script>
+
+</body>
+</html>
